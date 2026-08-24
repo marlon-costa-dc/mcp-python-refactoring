@@ -243,3 +243,5 @@ uv.lock
 bun.lockb
 .mcpregistry_github_token
 .mcpregistry_registry_token
+# --- ai-hub workspace local environment cache ---
+.direnv/
